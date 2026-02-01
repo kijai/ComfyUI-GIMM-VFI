@@ -1,7 +1,7 @@
 opencv-python
 numpy
 pillow
-cupy-cuda12x
+cupy-cuda13x
 timm
 omegaconf
 yacs
