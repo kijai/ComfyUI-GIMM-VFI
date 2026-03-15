@@ -19,10 +19,10 @@ import torch.nn.functional as F
 from functools import partial
 
 from timm.data import IMAGENET_DEFAULT_MEAN, IMAGENET_DEFAULT_STD
-from timm.models.layers import Mlp, DropPath, to_2tuple, trunc_normal_
-from timm.models.registry import register_model
+from timm.layers import Mlp, DropPath, to_2tuple, trunc_normal_
+from timm.models import register_model
 from timm.models.vision_transformer import Attention
-from timm.models.helpers import build_model_with_cfg#, overlay_external_default_cfg
+from timm.models import build_model_with_cfg#, overlay_external_default_cfg
 from .attention import MultiHeadAttention, LinearPositionEmbeddingSine
 from ...utils.utils import coords_grid, bilinear_sampler, upflow8
 
